@@ -2,6 +2,18 @@
 
 All notable changes to NirnayDAG are documented in this file based on the project's git history.
 
+## [3.2.0] - 2026-12-27
+
+### Added
+- **Documentation & agent setup website**: Added the `website/` site with SVG favicon, root `vercel.json` configuration, and live link in `README.md` (`https://nirnay-dag.vercel.app`).
+
+### Changed
+- **GitHub username update**: Updated repository URLs, `mcpName`, and MCP Registry namespace from `Yash4305d-y` / `io.github.Yash4305d-y/nirnay-dag` to `yashvkalyani` / `io.github.yashvkalyani/nirnay-dag` across `package.json`, `server.json`, `README.md`, `SECURITY.md`, `demo/`, and `website/`.
+- **CI & security maintenance**: Upgraded GitHub Actions workflows to v7, cleared lint warnings, and updated lockfile dependencies via `npm audit fix`.
+
+### Fixed
+- **Test stability**: Prevented duplicate stdin write `EPIPE` race in `decisionDiscoveryParity`.
+
 ## [3.1.1] - 2026-12-04
 
 ### Fixed
