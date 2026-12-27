@@ -554,7 +554,7 @@ const EndCardScene: React.FC = () => {
             color: COLORS.muted,
           }}
         >
-          https://github.com/Yash4305d-y/NirnayDAG
+          https://github.com/yashvkalyani/NirnayDAG
         </div>
       </div>
     </AbsoluteFill>

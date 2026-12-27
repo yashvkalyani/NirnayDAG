@@ -2,7 +2,7 @@
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability in NirnayDAG, please **do not** open a public GitHub issue. Instead, report it privately via GitHub Security Advisories on the repository (`https://github.com/Yash4305d-y/NirnayDAG/security/advisories/new`) or by contacting the maintainer directly (`howbow4305@gmail.com`).
+If you discover a security vulnerability in NirnayDAG, please **do not** open a public GitHub issue. Instead, report it privately via GitHub Security Advisories on the repository (`https://github.com/yashvkalyani/NirnayDAG/security/advisories/new`) or by contacting the maintainer directly (`howbow4305@gmail.com`).
 
 Please include:
 - A description of the issue and potential impact

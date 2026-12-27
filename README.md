@@ -3,12 +3,12 @@
 Turn Markdown Architecture Decision Records (ADRs) into a dependency graph so you can catch circular dependencies, measure blast radius before changing a decision, enforce lifecycle rules, and give AI coding agents architecture context over MCP.
 
 [![npm version](https://img.shields.io/npm/v/nirnay-dag)](https://www.npmjs.com/package/nirnay-dag)
-[![CI](https://github.com/Yash4305d-y/NirnayDAG/actions/workflows/ci.yml/badge.svg)](https://github.com/Yash4305d-y/NirnayDAG/actions/workflows/ci.yml)
+[![CI](https://github.com/yashvkalyani/NirnayDAG/actions/workflows/ci.yml/badge.svg)](https://github.com/yashvkalyani/NirnayDAG/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 **[NirnayDAG Website & Agent Setup](https://nirnay-dag.vercel.app/)**
 
-![NirnayDAG CLI Demo](https://raw.githubusercontent.com/Yash4305d-y/NirnayDAG/main/docs/hero.gif)
+![NirnayDAG CLI Demo](https://raw.githubusercontent.com/yashvkalyani/NirnayDAG/main/docs/hero.gif)
 
 ## Try it in 60 seconds
 
@@ -69,7 +69,7 @@ npx nirnay-dag init --agent <client>
 
 Add `--write` to write the config file (`--yes` skips confirmation), then run `npx nirnay-dag doctor` to verify the MCP handshake.
 
-![NirnayDAG MCP in Antigravity](https://raw.githubusercontent.com/Yash4305d-y/NirnayDAG/main/docs/agent-demo.gif)
+![NirnayDAG MCP in Antigravity](https://raw.githubusercontent.com/yashvkalyani/NirnayDAG/main/docs/agent-demo.gif)
 
 <details>
 <summary>Google Antigravity (tested end-to-end)</summary>
@@ -134,7 +134,7 @@ Then try these prompts in your connected AI agent:
 - `"I want to change how payment retries work in src/payments/retry.ts. Before editing anything, check which architecture decisions govern it and what would be affected"`
 - `"What about src/legacy-sessions/?"`
 
-![NirnayDAG Serve UI](https://raw.githubusercontent.com/Yash4305d-y/NirnayDAG/main/docs/ui-demo.gif)
+![NirnayDAG Serve UI](https://raw.githubusercontent.com/yashvkalyani/NirnayDAG/main/docs/ui-demo.gif)
 
 ## Reference
 

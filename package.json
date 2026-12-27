@@ -1,6 +1,6 @@
 {
   "name": "nirnay-dag",
-  "mcpName": "io.github.Yash4305d-y/nirnay-dag",
+  "mcpName": "io.github.yashvkalyani/nirnay-dag",
   "version": "3.1.1",
   "description": "Computational Architecture Decision Graph Engine, Linter & MCP Server",
   "keywords": [
@@ -18,11 +18,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Yash4305d-y/NirnayDAG.git"
+    "url": "git+https://github.com/yashvkalyani/NirnayDAG.git"
   },
-  "homepage": "https://github.com/Yash4305d-y/NirnayDAG#readme",
+  "homepage": "https://github.com/yashvkalyani/NirnayDAG#readme",
   "bugs": {
-    "url": "https://github.com/Yash4305d-y/NirnayDAG/issues"
+    "url": "https://github.com/yashvkalyani/NirnayDAG/issues"
   },
   "files": [
     "dist",
