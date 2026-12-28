@@ -2,6 +2,14 @@
 
 All notable changes to NirnayDAG are documented in this file based on the project's git history.
 
+## [3.2.1] - 2026-12-28
+
+### Security
+- **Transitive dependency updates**: Updated `es-toolkit` and `hono` via `npm audit fix` to resolve `GHSA-mc5p-3gj7-h877` (high) and `GHSA-fchq-xxfc-3c5m` (low).
+
+### Changed
+- **npm publishing**: Switched `.github/workflows/publish-npm.yml` to npm Trusted Publishing (OIDC) on Node 24 without `NPM_TOKEN`.
+
 ## [3.2.0] - 2026-12-27
 
 ### Added
