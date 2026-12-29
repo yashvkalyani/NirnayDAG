@@ -6,9 +6,13 @@ Turn Markdown Architecture Decision Records (ADRs) into a dependency graph so yo
 [![CI](https://github.com/yashvkalyani/NirnayDAG/actions/workflows/ci.yml/badge.svg)](https://github.com/yashvkalyani/NirnayDAG/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
-**[NirnayDAG Website & Agent Setup](https://nirnay-dag.vercel.app/)**
+**[NirnayDAG Website & Agent Setup](https://nirnay-dag.vercel.app/)** · **[Watch the Launch Video](https://youtu.be/6YHnXgWwHn4)**
 
 ![NirnayDAG CLI Demo](https://raw.githubusercontent.com/yashvkalyani/NirnayDAG/main/docs/hero.gif)
+
+## Launch video
+
+[![Watch the NirnayDAG launch video on YouTube](https://img.youtube.com/vi/6YHnXgWwHn4/maxresdefault.jpg)](https://youtu.be/6YHnXgWwHn4)
 
 ## Try it in 60 seconds
 
